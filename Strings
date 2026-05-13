@@ -1,0 +1,32 @@
+const name = "Hello"
+const repoCount = 50
+//string polation
+
+const final = `my name is ${name} and my repo count is ${repoCount}`
+// console.log(final)
+
+// let temp= new String('hello')
+
+// console.log(temp.length)
+// console.log(temp.toUpperCase())
+// console.log(temp.charAt(2))
+// console.log(temp.indexOf('e'))
+
+// const temp2 = temp.substr(0,3)
+// console.log(temp2)
+
+// const temp2 = temp.slice(-2) //negative value means count from end of string
+// console.log(temp2)
+// //  In slice(start, end):
+// //      negative start means:
+// //          length + start
+
+// const temp = "       hello     "
+// console.log(temp)
+// console.log(temp.trim())
+// console.log(temp.trimStart())
+// console.log(temp.trimEnd())
+
+
+const temp = " hello yo hello qwerty qazwsxedc dfgfhdtgfhdufg dfjjd "
+console.log(temp.split(' ')) //split is used to convert a string to a arr based on some condition(by condtionw e mean on which condition should we split ther string)
